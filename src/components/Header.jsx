@@ -2,9 +2,12 @@
 import React, { useState, useEffect } from "react";
 import { header } from "../data";
 import Nav from "../components/Nav";
+import NavMobile from "./NavMobile";
+import { RiMenu4Fill, RiCloseFill } from "react-icons/ri";
 
 const Header = () => {
   const [isActive, setIsActive] = useState(false);
+  const [navMobile, setNavMobile] = useState(false);
 
   useEffect(() => {
     window.addEventListener("scroll", () => {
@@ -30,6 +33,18 @@ const Header = () => {
         </button>
         <button className="btn btn-sm btn-primary">{btnSignupText}</button>
       </div>
+
+      <div
+        onClick={() => setNavMobile(!navMobile)}
+        className="lg:hidden absolute right-4"
+      >
+        {navMobile ? (
+          <RiCloseFill className="text-3xl text-primary-200 cursor-pointer" />
+        ) : (
+          <RiMenu4Fill className="text-3xl text-primary-200 cursor-pointer" />
+        )}
+      </div>
+      <NavMobile navMobile={navMobile} />
     </header>
   );
 };
