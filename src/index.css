@@ -4,9 +4,7 @@
 
 @layer base {
   body {
-    .font-secondary {
-      @apply text-neutral-400 bg-[#e5e5e5];
-    }
+    @apply font-secondary text-neutral-400 bg-[#e5e5e5];
   }
   h1,
   h2,
@@ -14,9 +12,7 @@
   h4,
   h5,
   h6 {
-    .font-primary {
-      @apply text-neutral-500;
-    }
+    @apply font-primary text-neutral-500;
   }
   .h1 {
     @apply text-[40px] leading-[40px] lg:text-[60px] lg:leading-[62px] font-extrabold;
@@ -55,10 +51,10 @@
     @apply font-primary font-bold uppercase text-[14px] leading-[18px] h-[46px] px-[40px] tracking-[1px];
   }
   .btn-primary {
-    @apply bg-primary-200 text-neutral-100 hover:bg-primary-200/90 transition;
+    @apply px-3 py-1 rounded-md bg-primary-200 text-neutral-100 hover:bg-primary-200/90 transition;
   }
   .btn-secondary {
-    @apply bg-white text-neutral-500 hover:bg-white/90 transition;
+    @apply px-2 py-1 rounded-md bg-white text-neutral-500 hover:bg-white/90 transition;
   }
   .link {
     @apply text-neutral-500 text-sm uppercase font-extrabold tracking-[1px];
