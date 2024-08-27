@@ -1,10 +1,24 @@
-// eslint-disable-next-line no-unused-vars
-import React from 'react'
+/* eslint-disable no-unused-vars */
+import React from "react";
+import { workouts } from "../data";
+import WorkoutSlider from "./WorkoutSlider";
 
 const Workouts = () => {
-  return (
-    <div>Workouts</div>
-  )
-}
+  const { title, icon } = workouts;
 
-export default Workouts
+  return (
+    <section className="section">
+      <div className="section-title-group max-w-[540px] mx-auto px-4 lg:px-0">
+        <img src={icon} alt="" />
+        <h2 className="h2 section-title">
+          {title} <span className="text-primary-200">.</span>
+        </h2>
+      </div>
+      <div>
+        <WorkoutSlider />
+      </div>
+    </section>
+  );
+};
+
+export default Workouts;

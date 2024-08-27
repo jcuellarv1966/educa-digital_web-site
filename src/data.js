@@ -43,3 +43,48 @@ export const banner = {
   textBtn: "Join Now",
   img: "",
 };
+
+export const about = {
+  icon: UsersIcn,
+  title: "Our misson",
+  subtitle1:
+    "We are distinguished by our unsurpassed motivating atmosphere, knowledgeable staff, and premier exercise equipment, which supports our members in meeting their individual fitness goals.",
+  subtitle2:
+    "The strength of our heart-felt identity is utilized to inspire every person that steps foot into our gyms to better themselves.",
+  link: "Join Now",
+};
+
+export const workouts = {
+  icon: CalendarIcn,
+  title: "Training programs",
+  programs: [
+    {
+      image: ResistanceImg,
+      name: "Resistance",
+    },
+    {
+      image: BoxingImg,
+      name: "Boxing",
+    },
+    {
+      image: BodyPumpImg,
+      name: "Body Pump",
+    },
+    {
+      image: YogaImg,
+      name: "Yoga",
+    },
+    {
+      image: FullBodyImg,
+      name: "Full Body",
+    },
+    {
+      image: FitnessImg,
+      name: "Fitness",
+    },
+    {
+      image: BattleRopeImg,
+      name: "Battle Rope",
+    },
+  ],
+};
