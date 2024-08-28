@@ -88,3 +88,74 @@ export const workouts = {
     },
   ],
 };
+
+export const pricing = {
+  icon: PriceIcn,
+  title: "Pricing plan",
+  plans: [
+    {
+      name: "Basic",
+      price: "20",
+      list: [
+        { name: "unlimited gym access" },
+        { name: "1 training programs" },
+        { name: "free fitness consultation" },
+      ],
+      delay: 600,
+    },
+    {
+      name: "Premium",
+      price: "35",
+      list: [
+        { name: "unlimited gym access" },
+        { name: "5 training programs" },
+        { name: "free fitness consultation" },
+        { name: "personal trainer" },
+      ],
+      delay: 800,
+    },
+    {
+      name: "Elite",
+      price: "49",
+      list: [
+        { name: "unlimited gym access" },
+        { name: "all training programs" },
+        { name: "free fitness consultation" },
+        { name: "personal trainer" },
+        { name: "50% off drinks" },
+      ],
+      delay: 1000,
+    },
+  ],
+};
+
+export const community = {
+  icon: CommunityIcn,
+  title: "Community",
+  testimonials: [
+    {
+      image: CommunityImg1,
+      name: "Mark A.",
+      message:
+        "“Great location, great price and great, helpful people. What to want more?”",
+    },
+    {
+      image: CommunityImg2,
+      name: "Lauren K.",
+      message:
+        "“Gymme changed my life. Not only physically but mentally as well. I’m a better mother, and all around better human being because of this gym.”",
+    },
+    {
+      image: CommunityImg3,
+      name: "Jhon D.",
+      message:
+        "“Love these workouts! Trainers are knowledgeable and motivating. Gymme is wonderful!”",
+    },
+    {
+      image: CommunityImg4,
+      name: "Anne R.",
+      message:
+        "“Love these workouts! Trainers are knowledgeable and motivating. Gymme is wonderful!”",
+    },
+  ],
+};
