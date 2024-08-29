@@ -1,13 +1,12 @@
-/* eslint-disable no-unused-vars */
 // images
 import Logo from "../src/assets/img/header/logo.png";
-import ResistanceImg from "../src/assets/img/workouts/resistance.png";
-import BoxingImg from "../src/assets/img/workouts/boxing.png";
-import BodyPumpImg from "../src/assets/img/workouts/body-pump.png";
-import YogaImg from "../src/assets/img/workouts/yoga.png";
-import FullBodyImg from "../src/assets/img/workouts/full-body.png";
-import FitnessImg from "../src/assets/img/workouts/fitness.png";
-import BattleRopeImg from "../src/assets/img/workouts/battle-rope.png";
+import ResistanceImg from "../src/assets/img/workouts/CentroConciliacionExtraJudicial.jpg";
+import BoxingImg from "../src/assets/img/workouts/CapacitacionNuevasTecnologias2.png";
+import BodyPumpImg from "../src/assets/img/workouts/ProyectosProductivosEcosustentables.jpg";
+import YogaImg from "../src/assets/img/workouts/EventosCiudadanos.webp";
+import FullBodyImg from "../src/assets/img/workouts/IndicadoresGestionPublica3.jpg";
+import FitnessImg from "../src/assets/img/workouts/LineasCreditos.jpg";
+import BattleRopeImg from "../src/assets/img/workouts/AsesoriaLegalContable.png";
 import CommunityImg1 from "../src/assets/img/community/img1.png";
 import CommunityImg2 from "../src/assets/img/community/img2.png";
 import CommunityImg3 from "../src/assets/img/community/img3.png";
@@ -27,64 +26,76 @@ export const header = {
 };
 
 export const nav = [
-  { name: "Home", href: "/" },
-  { name: "About", href: "/about" },
-  { name: "Workouts", href: "/" },
-  { name: "Pricing", href: "/" },
-  { name: "Community", href: "/" },
-  { name: "FAQ", href: "/" },
+  { name: "Inicio", href: "/" },
+  { name: "Quienes Somos", href: "/about" },
+  { name: "Nuestro Trabajo", href: "/" },
+  { name: "Publicaciones", href: "/" },
+  { name: "Ejes Estrategicos", href: "/" },
+  { name: "Productos", href: "/" },
+  { name: "Contactenos", href: "/" },
 ];
 
 export const banner = {
-  titlePart1: "Aprende las Nuevas Tecnologías",
-  titlePart2: "– Ahora.",
+  titlePart1:
+    "La gobernabilidad democrática es requisito para el Desarrollo Nacional",
+  titlePart2: "... Ahora!",
   subtitle:
-    "Inteligencia Artifical Generativa, Robotica, Aprendizaje Profundo, Agentes Inteligentes, Ciencia de Datos y mucho mas ...",
+    "Por esto promovemos que la ciudadanía y sus organizaciones desarrollen políticas, planes y agendas inclusivas nacionales y regionales, que favorezcan el bien común y el desarrollo humano ...",
   textBtn: "Join Now",
   img: "",
 };
 
 export const about = {
   icon: UsersIcn,
-  title: "Our misson",
+  title: "Nuestra Mision",
   subtitle1:
-    "We are distinguished by our unsurpassed motivating atmosphere, knowledgeable staff, and premier exercise equipment, which supports our members in meeting their individual fitness goals.",
+    "Hoy existe un creciente consenso acerca de la importancia del BUEN GOBIERNO, para el crecimiento económico sustentable y la lucha contra la corrupcion, la pobreza y la exclusión. La complejidad de la problemática relativa a la gobernabilidad y al proceso de cambio institucional requiere herramientas de diagnóstico y análisis. Por ello, EDUCA DIGITAL desarrolla  Perfiles de Gobernabilidad como una herramienta de análisis y diagnóstico del grado de buen gobierno existente en nuestro pais. Nuestra mision es fortalecer la gobernabilidad democrática en el República del Perú.",
   subtitle2:
-    "The strength of our heart-felt identity is utilized to inspire every person that steps foot into our gyms to better themselves.",
-  link: "Join Now",
+    "Reconocemos al ser humano como el gestor, centro y fin de la vida, por lo que nos proponemos la siguiente MISION: Promover el desarrollo humano, mejorando las condiciones sociales, ambientales, económicas y políticas de las poblaciones vulnerables en el territorio nacional; fortaleciendo capacidades de mujeres y hombres, para el ejercicio efectivo de sus derechos civicos y lograr la igualdad de oportunidades.",
+  link: "Unete Ahora",
+};
+
+export const vision = {
+  icon: UsersIcn,
+  title: "Nuestra Vision",
+  subtitle1:
+    "Nuestra vision es convertir a EDUCA DIGITAL en un actor estratégico a nivel local, regional y nacional, con capacidad para establecer sinergias entre sectores públicos, privados y sociedad civil, incrementando la eficacia en la generación de cambios locales y creación de valor social. Obtener el reconocimiento de la sociedad por la alta calidad de nuestros servicios y el nivel profesional de nuestros colaboradores y colaboradoras.  Inspirar confianza en la población por la solidez de nuestros valores y principios.  Practicar y promover el ecumenismo, la democracia, la equidad, tolerancia, transparencia y solidaridad",
+  subtitle2:
+    "EDUCA DIGITAL es una institucion innovadora, democratizadora y generadora de oportunidades para una vida digna, con capacidad de fomentar e involucrarse em politicas locales, regionales y nacionales, que sirvan para la construccion de una sociedad mas justa y mas prospera.",
+  link: "Unete Ahora",
 };
 
 export const workouts = {
   icon: CalendarIcn,
-  title: "Training programs",
+  title: "Nuestro Trabajo",
   programs: [
     {
       image: ResistanceImg,
-      name: "Resistance",
+      name: "Centro de Conciliacion Extrajudicial",
     },
     {
       image: BoxingImg,
-      name: "Boxing",
+      name: "Capacitacion en nuevas Tecnologias",
     },
     {
       image: BodyPumpImg,
-      name: "Body Pump",
+      name: "Proyectos Productivos Ecosustentables con Energias Renovables",
     },
     {
       image: YogaImg,
-      name: "Yoga",
+      name: "Eventos ciudadanos para la Aperura Democratica",
     },
     {
       image: FullBodyImg,
-      name: "Full Body",
+      name: "Indicadores de eficiencia y buenas practicas, de la gestion publica",
     },
     {
       image: FitnessImg,
-      name: "Fitness",
+      name: "Lineas de creditos blandos para PYMEs",
     },
     {
       image: BattleRopeImg,
-      name: "Battle Rope",
+      name: "Asesoria Legal, Contable y Tributaria para PYMEs",
     },
   ],
 };

@@ -1,6 +1,7 @@
 import Header from "./components/Header";
 import Banner from "./components/Banner";
 import About from "./components/About";
+import Vision from "./components/Vision";
 import Workouts from "./components/Workouts";
 import Pricing from "./components/Pricing";
 import Community from "./components/Community";
@@ -14,6 +15,7 @@ function App() {
       <Header />
       <Banner />
       <About />
+      <Vision />
       <Workouts />
       <Pricing />
       <Community />

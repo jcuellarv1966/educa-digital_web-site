@@ -34,7 +34,7 @@ export default {
         page: "#fcfcff",
       },
       backgroundImage: {
-        banner: "url('/src/assets/img/banner/AI_03.gif')",
+        banner: "url('/src/assets/img/banner/Fachada.jpg')",
         faq: "url('/src/assets/img/faq/bg.svg')",
       },
       backgroundSize: {

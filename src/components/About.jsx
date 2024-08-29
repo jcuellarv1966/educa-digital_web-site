@@ -9,7 +9,7 @@ const About = () => {
   return (
     <section
       name="about"
-      className="py-[80px] md:py-[110px] lg:pt-[140px] lg:pb-[180px]"
+      className="py-[40px] md:py-[64px] lg:pt-[35px] lg:pb-[24px]"
     >
       <div className="container mx-auto px-[20px] lg:px-[135px]">
         <div className="section-title-group justify-start">

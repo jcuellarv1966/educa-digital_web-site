@@ -36,7 +36,7 @@
     @apply font-secondary font-normal text-[16px] leading-[26px];
   }
   .text-body-md {
-    @apply font-secondary font-normal text-[20px] leading-[32px];
+    @apply font-secondary font-black text-[24px] leading-[36px];
   }
   .text-body-lg {
     @apply font-secondary font-normal text-[24px] leading-[34px];

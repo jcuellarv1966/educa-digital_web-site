@@ -35,8 +35,8 @@ const WorkoutSlider = () => {
             key={idx}
           >
             <img className="w-full h-full object-cover" src={image} alt="" />
-            <div className="absolute left-[20px] bottom-[20px] bg-white h-[26px] px-[14px] flex items-center justify-center rounded-[1px]">
-              <div className="font-primary font-semibold text-sm text-neutral-500">
+            <div className="absolute left-[4px] sm:left-[8px] md:left-[10px] lg:left-[12px] xl:left-[32px] bottom-[20px] bg-white h-[44px] w-[252px] bg-opacity-70 px-[8px] flex items-center justify-center rounded-[1px]">
+              <div className="font-primary font-extrabold text-xs sm:text-[12px] md:text-[12px] lg:text-[13px] xl:text-sm text-black text-center">
                 {name}
               </div>
             </div>

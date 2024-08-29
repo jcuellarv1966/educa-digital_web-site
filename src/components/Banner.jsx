@@ -11,13 +11,13 @@ const Banner = () => {
         <div className="flex items-center h-full relative -space-x-48 lg:-space-x-24">
           <div className="text-white flex-1 z-10 pl-6 lg:pl-0">
             <h1
-              className="h1 text-white mb-8 text-center"
+              className="h1 text-white mb-8 text-center [text-shadow:1px_1px_2px_var(--tw-shadow-color)] shadow-gray-700"
             >
               {titlePart1} <br />
               <span className="text-primary-200">{titlePart2}</span>
             </h1>
             <p
-              className="max-w-[415px] text-body-md lg:text-body-lg mb-8 text-center"
+              className="max-w-[415px] text-body-md lg:text-body-lg mb-8 text-center [text-shadow:1px_1px_2px_var(--tw-shadow-color)] shadow-black text-yellow-200"
             >
               {subtitle}
             </p>
