@@ -4,10 +4,13 @@ import { header } from "../data";
 import Nav from "../components/Nav";
 import NavMobile from "./NavMobile";
 import { RiMenu4Fill, RiCloseFill } from "react-icons/ri";
+import { menuItemsData } from "./menuItemsData";
+import MenuItems from "./MenuItems";
 
 const Header = () => {
   const [isActive, setIsActive] = useState(false);
   const [navMobile, setNavMobile] = useState(false);
+  const depthLevel = 0;
 
   useEffect(() => {
     window.addEventListener("scroll", () => {
@@ -26,14 +29,23 @@ const Header = () => {
       <a href="/">
         <img className="h-[30px]" src={logo} alt="" />
       </a>
-      <Nav />
+      {/* Nabvar */}
+      <nav className="desktop-nav">
+        <ul className="menus">
+          {menuItemsData.map((menu, index) => {
+            return (
+              <MenuItems items={menu} key={index} depthLevel={depthLevel} />
+            );
+          })}
+        </ul>
+      </nav>
+
       <div className="hidden lg:flex space-x-4">
         <button className="btn btn-sm text-white hover:text-primary-200 transition">
           {btnLoginText}
         </button>
         <button className="btn btn-sm btn-primary">{btnSignupText}</button>
       </div>
-
       <div
         onClick={() => setNavMobile(!navMobile)}
         className="lg:hidden absolute right-4"
