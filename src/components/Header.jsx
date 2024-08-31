@@ -1,21 +1,16 @@
-/* eslint-disable no-unused-vars */
 import React, { useState, useEffect } from "react";
-import { Link } from 'react-router-dom';
 import { header } from "../data";
-import Nav from "../components/Nav";
-import NavMobile from "./NavMobile";
-import { RiMenu4Fill, RiCloseFill } from "react-icons/ri";
 import { menuItemsData } from "./menuItemsData";
 import MenuItems from "./MenuItems";
+import MobileNav from "./MobileNav";
 
 const Header = () => {
   const [isActive, setIsActive] = useState(false);
-  const [navMobile, setNavMobile] = useState(false);
   const depthLevel = 0;
 
   useEffect(() => {
     window.addEventListener("scroll", () => {
-      window.scrollY > 80 ? setIsActive(true) : setIsActive(false);
+      window.scrollY > 0 ? setIsActive(true) : setIsActive(false);
     });
   });
 
@@ -30,7 +25,7 @@ const Header = () => {
       <a href="/">
         <img className="h-[30px]" src={logo} alt="" />
       </a>
-      {/* Nabvar */}
+      {/* for large screens */}
       <nav className="desktop-nav">
         <ul className="menus">
           {menuItemsData.map((menu, index) => {
@@ -40,24 +35,14 @@ const Header = () => {
           })}
         </ul>
       </nav>
-
       <div className="hidden lg:flex space-x-4">
         <button className="btn btn-sm text-white hover:text-primary-200 transition">
           {btnLoginText}
         </button>
         <button className="btn btn-sm btn-primary">{btnSignupText}</button>
       </div>
-      <div
-        onClick={() => setNavMobile(!navMobile)}
-        className="lg:hidden absolute right-4"
-      >
-        {navMobile ? (
-          <RiCloseFill className="text-3xl text-primary-200 cursor-pointer" />
-        ) : (
-          <RiMenu4Fill className="text-3xl text-primary-200 cursor-pointer" />
-        )}
-      </div>
-      <NavMobile navMobile={navMobile} />
+      {/* for small screens */}
+      <MobileNav />
     </header>
   );
 };

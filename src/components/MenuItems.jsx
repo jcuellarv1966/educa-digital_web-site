@@ -52,10 +52,9 @@ const MenuItems = ({ items, depthLevel }) => {
             type="button"
             aria-haspopup="menu"
             aria-expanded={dropdown ? "true" : "false"}
-            onClick={() => toggleDropdown()}
+            onClick={() => setDropdown((prev) => !prev)}
           >
             <Link to={items.url}>{items.title}</Link>
-            {/* {items.title}{" "} */}
             {depthLevel > 0 ? <span>&raquo;</span> : <span className="arrow" />}
           </button>
           <Dropdown
