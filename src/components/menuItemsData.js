@@ -1,54 +1,98 @@
 export const menuItemsData = [
   {
-    title: "Home",
+    title: "Inicio",
     url: "/",
   },
   {
-    title: "Services",
-    url: "/services",
-  },
-  {
-    title: "About",
+    title: "Quienes Somos",
     url: "/about",
   },
   {
-    title: 'Other Services',
-    url: '/otherservices',
+    title: "Productos",
+    url: "/productos",
+  },
+  {
+    title: "Capacitaciones",
+    url: "/capacitaciones",
     submenu: [
       {
-        title: 'Web Design',
-        url: 'web-design',
+        title: "Catalogo de Cursos",
+        url: "catalogocursos",
       },
       {
-        title: 'Web Development',
-        url: 'web-dev',
+        title: "Campus Virtual",
+        url: "campusvirtual",
       },
       {
-        title: 'SEO',
-        url: 'seo',
+        title: "Diplomados",
+        url: "diplomados",
       },
     ],
   },
   {
-    title: 'Web Development',
-    url: 'web-dev',
+    title: "Publicaciones",
+    url: "/publicaciones",
     submenu: [
       {
-        title: 'Frontend',
-        url: 'frontend',
+        title: "Cambio Climatico",
+        url: "cambioclimatico",
       },
       {
-        title: 'Backend',
+        title: "Mercados y Finanzas",
+        url: "mercadosfinanzas",
+      },
+      {
+        title: "Ciudadania y Desarrollo Local",
+        url: "ciudadaniadesarrollo",
+      },
+    ],
+  },
+  {
+    title: "Nuestro Trabajo",
+    url: "nuestrotrabajo",
+    submenu: [
+      {
+        title: "Proyectos",
+        url: "proyectos",
+      },
+      {
+        title: "Noticias",
         submenu: [
           {
-            title: 'NodeJS',
-            url: 'node',
+            title: "Educa Digital",
+            url: "educadigital",
           },
           {
-            title: 'PHP',
-            url: 'php',
+            title: "La Sociedad Opina",
+            url: "sociedadopina",
           },
         ],
+      },
+      {
+        title: "Campañas",
+        url: "campañas",
+        submenu: [
+          {
+            title: "Sumate a la Accion Climatica",
+            url: "sumate",
+          },
+          {
+            title: "Nuestros Proyectos, nuestra Identidad",
+            url: "identidad",
+          },
+          {
+            title: "Juntos por la Gobernabilidad",
+            url: "juntos",
+          },
+        ],
+      },
+      {
+        title: "Eventos",
+        url: "eventos",
+      },
+      {
+        title: "Convocatorias y Licitaciones",
+        url: "convocatoriaslicitaciones",
       },
     ],
   },

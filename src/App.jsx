@@ -1,27 +1,20 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Header from "./components/Header";
-import Banner from "./components/Banner";
-import About from "./components/About";
-import Vision from "./components/Vision";
-import Workouts from "./components/Workouts";
-import Pricing from "./components/Pricing";
-import Community from "./components/Community";
-import Faq from "./components/Faq";
-import Join from "./components/Join";
 import Footer from "./components/Footer";
+import HomePage from "./pages/HomePage";
+import WhoAre from "./pages/WhoAre";
 
 function App() {
   return (
     <div className="max-w-[1440px] mx-auto bg-page overflow-hidden relative">
-      <Header />
-      <Banner />
-      <About />
-      <Vision />
-      <Workouts />
-      <Pricing />
-      <Community />
-      <Faq />
-      <Join />
-      <Footer />
+      <BrowserRouter>
+        <Header />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<WhoAre />} />
+        </Routes>
+        <Footer />
+      </BrowserRouter>
     </div>
   );
 }

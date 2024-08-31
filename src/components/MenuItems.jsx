@@ -1,4 +1,6 @@
+/* eslint-disable react/prop-types */
 import { useState, useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import Dropdown from "./Dropdown";
 
 const MenuItems = ({ items, depthLevel }) => {
@@ -28,37 +30,63 @@ const MenuItems = ({ items, depthLevel }) => {
     setDropdown(false);
   };
 
+  const toggleDropdown = () => {
+    setDropdown((prev) => !prev);
+  };
+
+  const closeDropdown = () => {
+    dropdown && setDropdown(false);
+  };
+
   return (
     <li
       className="menu-items"
       ref={ref}
       onMouseEnter={onMouseEnter}
       onMouseLeave={onMouseLeave}
+      onClick={closeDropdown}
     >
-      {items.submenu ? (
+      {items.url && items.submenu ? (
         <>
           <button
             type="button"
             aria-haspopup="menu"
             aria-expanded={dropdown ? "true" : "false"}
-            onClick={() => setDropdown((prev) => !prev)}
+            onClick={() => toggleDropdown()}
           >
-            {items.title}{" "}
+            <Link to={items.url}>{items.title}</Link>
+            {/* {items.title}{" "} */}
             {depthLevel > 0 ? <span>&raquo;</span> : <span className="arrow" />}
           </button>
           <Dropdown
+            depthLevel={depthLevel}
             submenus={items.submenu}
             dropdown={dropdown}
+          />
+        </>
+      ) : !items.url && items.submenu ? (
+        <>
+          <button
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded={dropdown ? "true" : "false"}
+          >
+            {items.title}
+            {depthLevel > 0 ? <span>&raquo;</span> : <span className="arrow" />}
+          </button>
+          <Dropdown
             depthLevel={depthLevel}
+            submenus={items.submenu}
+            dropdown={dropdown}
           />
         </>
       ) : (
-        <a
-          href={items.url}
+        <Link
+          to={items.url}
           className="text-white hover:text-primary-200 transition"
         >
           {items.title}
-        </a>
+        </Link>
       )}
     </li>
   );

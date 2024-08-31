@@ -1,3 +1,4 @@
+/* eslint-disable react/prop-types */
 import MenuItems from "./MenuItems";
 
 const Dropdown = ({ submenus, dropdown, depthLevel }) => {
