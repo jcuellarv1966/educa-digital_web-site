@@ -30,10 +30,6 @@ const MenuItems = ({ items, depthLevel }) => {
     setDropdown(false);
   };
 
-  const toggleDropdown = () => {
-    setDropdown((prev) => !prev);
-  };
-
   const closeDropdown = () => {
     dropdown && setDropdown(false);
   };

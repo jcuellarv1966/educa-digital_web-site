@@ -26,7 +26,7 @@ const Banner = () => {
             </button>
           </div>
           <div
-            className='bg-purple-50 w-full h-full bg-banner bg-cover bg-right lg:bg-center bg-no-repeat flex-1'
+            className='bg-purple-50 w-full h-full bg-banner bg-cover bg-right lg:bg-rght bg-no-repeat flex-1'
           ></div>
         </div>
       </div>

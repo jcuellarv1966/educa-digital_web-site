@@ -3,6 +3,8 @@ import { header } from "../data";
 import { menuItemsData } from "./menuItemsData";
 import MenuItems from "./MenuItems";
 import MobileNav from "./MobileNav";
+import { FaWhatsapp, FaFacebook, FaInstagram } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 
 const Header = () => {
   const [isActive, setIsActive] = useState(false);
@@ -20,7 +22,7 @@ const Header = () => {
     <header
       className={`${
         isActive ? "bg-neutral-500 py-[16px]" : "bg-transparent py-[20px]"
-      } fixed max-w-[1440px] left-0 right-0 mx-auto flex justify-between items-center px-[20px] lg:px-[80px] z-30 transition-all duration-300`}
+      } fixed max-w-[1440px] left-0 right-0 mx-auto flex justify-between items-center px-[20px] lg:px-[30px] z-30 transition-all duration-300`}
     >
       <a href="/">
         <img className="h-[30px]" src={logo} alt="" />
@@ -41,6 +43,60 @@ const Header = () => {
         </button>
         <button className="btn btn-sm btn-primary">{btnSignupText}</button>
       </div>
+      <li className="flex items-center">
+        <a
+          className={
+            (isActive
+              ? "lg:text-white lg:hover:text-green-400 text-white hover:text-green-400"
+              : "text-white hover:text-green-600") +
+            " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
+          }
+          href="https://www.instagram.com/gatu_mania/"
+          target={"_blank"}
+          rel="noreferrer"
+        >
+          <FaWhatsapp />
+        </a>
+        <a
+          className={
+            (isActive
+              ? "lg:text-white lg:hover:text-green-400 text-white hover:text-green-600"
+              : "text-white hover:text-green-600") +
+            " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
+          }
+          href="https://www.instagram.com/gatu_mania/"
+          target={"_blank"}
+          rel="noreferrer"
+        >
+          <FaFacebook />
+        </a>
+        <a
+          className={
+            (isActive
+              ? "lg:text-white lg:hover:text-green-600 text-white hover:text-green-600"
+              : "text-white hover:text-green-600") +
+            " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
+          }
+          href="https://www.instagram.com/gatu_mania/"
+          target={"_blank"}
+          rel="noreferrer"
+        >
+          <FaInstagram />
+        </a>
+        <a
+          className={
+            (isActive
+              ? "lg:text-white lg:hover:text-green-600 text-white hover:text-green-600"
+              : "text-white hover:text-green-600") +
+            " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
+          }
+          href="https://www.instagram.com/gatu_mania/"
+          target={"_blank"}
+          rel="noreferrer"
+        >
+          <FaXTwitter />
+        </a>
+      </li>
       {/* for small screens */}
       <MobileNav />
     </header>
