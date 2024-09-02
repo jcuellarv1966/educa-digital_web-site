@@ -3,7 +3,7 @@ import { header } from "../data";
 import { menuItemsData } from "./menuItemsData";
 import MenuItems from "./MenuItems";
 import MobileNav from "./MobileNav";
-import { FaWhatsapp, FaFacebook, FaInstagram } from "react-icons/fa";
+import { FaWhatsapp, FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 const Header = () => {
@@ -51,7 +51,7 @@ const Header = () => {
               : "text-white hover:text-green-600") +
             " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
           }
-          href="https://www.instagram.com/gatu_mania/"
+          href="https://www.whatsapp.com/"
           target={"_blank"}
           rel="noreferrer"
         >
@@ -64,7 +64,7 @@ const Header = () => {
               : "text-white hover:text-green-600") +
             " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
           }
-          href="https://www.instagram.com/gatu_mania/"
+          href="https://www.facebook.com/?locale=es_LA"
           target={"_blank"}
           rel="noreferrer"
         >
@@ -77,7 +77,7 @@ const Header = () => {
               : "text-white hover:text-green-600") +
             " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
           }
-          href="https://www.instagram.com/gatu_mania/"
+          href="https://www.instagram.com/educadigital1966/"
           target={"_blank"}
           rel="noreferrer"
         >
@@ -90,11 +90,24 @@ const Header = () => {
               : "text-white hover:text-green-600") +
             " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
           }
-          href="https://www.instagram.com/gatu_mania/"
+          href="https://x.com/educadigital66"
           target={"_blank"}
           rel="noreferrer"
         >
           <FaXTwitter />
+        </a>
+        <a
+          className={
+            (isActive
+              ? "lg:text-white lg:hover:text-green-600 text-white hover:text-green-600"
+              : "text-white hover:text-green-600") +
+            " px-2 py-4 lg:py-2 flex items-center text-xs uppercase font-bold"
+          }
+          href="https://www.youtube.com/channel/UCyk9HpIcbQcQ9RcsF3Hwksw"
+          target={"_blank"}
+          rel="noreferrer"
+        >
+          <FaYoutube />
         </a>
       </li>
       {/* for small screens */}

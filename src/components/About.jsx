@@ -10,6 +10,7 @@ const About = () => {
     <section
       name="about"
       className="py-[40px] md:py-[64px] lg:pt-[35px] lg:pb-[24px]"
+      id="about"
     >
       <div className="container mx-auto px-[20px] lg:px-[135px]">
         <div className="section-title-group justify-start">
